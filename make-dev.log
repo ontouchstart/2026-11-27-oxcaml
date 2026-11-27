@@ -1,0 +1,25 @@
+docker compose run --rm oxcaml
+Container 2026-11-27-oxcaml-oxcaml-run-dc9c21892c3c Creating 
+Container 2026-11-27-oxcaml-oxcaml-run-dc9c21892c3c Created 
+OxCaml 5.4.0+ox Development Environment
+=======================================
+
+Available commands:
+  configurePhase           - Pre-build setup
+  make boot-compiler       - Quick build (recommended for development)
+  make boot-_install       - Quick install (recommended for development)
+  make fmt                 - Auto-format code
+  make                     - Full build
+  make install             - Install
+  make test                - Run all tests
+  make test-one TEST=...   - Run a single test
+  make ppxlib-build        - Build ppxlib and its dependencies
+  make ppxlib-install      - Install them (AST_DEPENDENT_LIBS_PREFIX=...)
+  make jsoo-build          - Build js_of_ocaml, wasm_of_ocaml and their JSIR stdlibs
+  make jsoo-install        - Install them (AST_DEPENDENT_LIBS_PREFIX=...)
+  make jsoo-test           - Run core JSOO compiler and JS/Wasm regressions
+  make test-without-jsir   - Run all tests but the JSIR ones
+  make merlin-build        - Build Merlin
+  make merlin-test         - Run the Merlin tests
+  make merlin-promote      - Promote Merlin test output
+

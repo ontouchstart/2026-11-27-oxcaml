@@ -1,0 +1,6 @@
+services:
+  oxcaml:
+    build:
+      context: .
+      dockerfile: oxcaml.dockerfile
+
