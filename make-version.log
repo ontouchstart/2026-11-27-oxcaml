@@ -1,0 +1,6 @@
+make version       
+docker compose run --rm oxcaml /oxcaml/_install/bin/ocaml --version
+Container 2026-11-27-oxcaml-oxcaml-run-d5b9c8ce36a6 Creating 
+Container 2026-11-27-oxcaml-oxcaml-run-d5b9c8ce36a6 Created 
+The OCaml toplevel, version 5.4.0+ox
+
